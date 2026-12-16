@@ -1,0 +1,61 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{rf-hdj}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=01a0a5c911adb2154c5ad78a3a7202a2}{%
+           family={Pépin},
+           familyi={P\bibinitperiod},
+           given={Mélodie},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Radio France}%
+      }
+      \strng{namehash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{fullhash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{fullhashraw}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{bibnamehash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{authorbibnamehash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{authornamehash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{authorfullhash}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \strng{authorfullhashraw}{01a0a5c911adb2154c5ad78a3a7202a2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{french}
+      \field{title}{En Alaska, deux candidats Dan Sullivan pour embrouiller les électeurs aux midterms}
+      \field{urlday}{5}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.radiofrance.fr/franceinfo/podcasts/l-histoire-du-jour/l-histoire-du-jour-du-mercredi-04-novembre-2026-1105460
+      \endverb
+      \verb{url}
+      \verb https://www.radiofrance.fr/franceinfo/podcasts/l-histoire-du-jour/l-histoire-du-jour-du-mercredi-04-novembre-2026-1105460
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
